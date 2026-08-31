@@ -101,10 +101,10 @@ class Group(WorkspaceObject):
 
     def flippedVersion(self):
         slipnet = self.ctx.slipnet
-        flippedBonds = [b.flippedversion() for b in self.bondList]
-        flippedGroup = self.groupCategory.getRelatedNode(slipnet.flipped)
+        flippedBonds = [b.flippedVersion() for b in self.bondList]
+        flippedGroup = self.groupCategory.getRelatedNode(slipnet.opposite)
         flippedDirection = self.directionCategory.getRelatedNode(
-            slipnet.flipped)
+            slipnet.opposite)
         return Group(self.string, flippedGroup, flippedDirection,
                      self.facet, self.objectList, flippedBonds)
 

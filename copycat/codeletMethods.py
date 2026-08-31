@@ -1035,7 +1035,7 @@ def correspondence_strength_tester(ctx, codelet):
             (objectFromTarget in workspace.objects or
              correspondence.flipTargetObject and
              not workspace.target.equivalentGroup(
-                 objectFromTarget.flipped_version())))
+                 objectFromTarget.flippedVersion())))
     correspondence.updateStrength()
     strength = correspondence.totalStrength
     # TODO: use entropy
